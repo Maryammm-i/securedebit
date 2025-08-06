@@ -1,0 +1,537 @@
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+:root {
+    --primary-color: #ffffff;
+    --white-darker: #595959;
+    --body-color: rgba(245, 245, 245, 1);
+    --darker-active: rgba(0, 0, 0, 1);
+    --Light-Blue: rgba(27, 130, 226, 1);
+    --white-Dark-active: rgba(115, 115, 115, 1);
+    --off-white: rgba(245, 245, 245, 1);
+}
+
+p {
+    font-size: 3rem;
+}
+
+html {
+    font-size: 0.69444vw;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Urbanist", sans-serif;
+    background-color: var(--body-color);
+}
+
+.nav {
+    display: flex;
+    padding-block: 3rem;
+    justify-content: space-around;
+    background-color: white;
+
+    img {
+        width: 17rem;
+    }
+
+    ul {
+        display: flex;
+        gap: .5rem;
+        list-style: none;
+
+        a {
+            padding-inline: 1.4rem;
+            padding-block: 1rem;
+            font-size: 1.4rem;
+            font-weight: 500;
+            border-radius: .3rem;
+            text-decoration: none;
+
+            &:hover {
+                background-color: var(--white-darker);
+                transition: .2s ease-in;
+                color: white;
+            }
+
+            l1 {}
+        }
+    }
+
+    button {
+        border: 1px solid var(--white-darker);
+        padding: 1rem 2.3rem;
+        border-radius: .5rem;
+    }
+}
+
+.hero {
+    background-color: var(--off-white);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 8rem;
+
+    .profile-container {
+        display: flex;
+        gap: 3rem;
+        width: 30rem;
+        margin-bottom: 2.5rem;
+    }
+
+    .profile-text {
+        font-size: 7.5rem;
+        text-transform: capitalize;
+        line-height: 9rem;
+
+
+        text-align: center;
+        /* max-width: 75rem; */
+
+        span {
+            color: var(--Light-Blue);
+        }
+    }
+
+    p {
+        font-size: 2.8rem;
+        flex-direction: column;
+        margin: 3rem;
+        max-width: 60rem;
+        text-align: center;
+        color: var(--white-darker);
+    }
+
+    button {
+        padding: 1rem;
+        border-radius: .5rem;
+        background-color: var(--Light-Blue);
+    }
+}
+
+/* about section */
+
+.about-section {
+    padding: 15rem 10rem;
+    justify-content: space-evenly;
+    border: 1px solid red;
+
+}
+
+
+.about-container {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 1.3rem;
+    gap: 3.5rem;
+    /* max-width: 1000rem; */
+
+}
+
+.about-image {
+    flex: 1 1 350px;
+    /* border: 4px solid #e0e0e0; */
+    /* border-radius: 1.7rem; */
+    padding: 3px;
+    width: 20rem;
+
+}
+
+.about-image img {
+    width: 100%;
+    height: 36rem;
+    border-radius: 1.8rem;
+    background: none;
+}
+
+.about-content {
+    background-color: rgba(230, 230, 230, 1);
+    /* border: 2px solid; */
+    flex: 2 1 400px;
+    text-align: center;
+    border-radius: 1.8rem;
+    color: rgba(89, 89, 89, 1);
+    /* height: 37rem; */
+    /* font-size: 150rem; */
+    font-family: 'urbanist', sans-serif;
+    /* width: 20rem; */
+    margin-top: 39px;
+    padding: 1.6rem;
+
+}
+
+.about-content h2 {
+    text-align: center;
+    justify-content: center;
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: #333;
+    /* color: #222; */
+}
+
+.about-content span {
+    color: #007bff;
+    justify-content: center;
+
+}
+
+.about-content p {
+    justify-content: center;
+    /* adjust font size to fit design  */
+    font-size: 2.0rem;
+    line-height: 2.5rem;
+    word-spacing: -2%;
+    max-width: 34rem;
+    margin-bottom: 18px;
+    margin-top: 10px;
+    color: #333;
+
+}
+
+.about-content ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-bottom: 20px;
+}
+
+.about-content ul li {
+    font-size: 1rem;
+    color: #444;
+    margin-bottom: 10px;
+}
+
+/* services section */
+.services {
+    padding: 3rem;
+    border: 1px solid red;
+    background-color: white;
+
+
+}
+
+h1 {
+    text-align: center;
+    color: #007bff;
+    font-size: 2.5rem;
+}
+
+h2 {
+    color: #007bff;
+}
+
+.card-container {
+    border-radius: 3rem;
+    /* border: 1px solid red; */
+    margin: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    padding: 6rem;
+    gap: 3rem;
+
+}
+
+.card {
+    width: 50%;
+    background-color: #F5F5F5;
+    border: 1px;
+    padding: 6rem;
+    border-radius: 2.5rem;
+}
+
+.card-content {
+    padding: 20px;
+    text-align: center;
+    max-width: 3rem;
+
+
+}
+
+.card-title {
+    margin-top: 3rem;
+    margin-bottom: .2rem;
+    color: #333;
+    text-align: center;
+    font-size: 3rem;
+}
+
+.card-text {
+    color: #666;
+    font-size: 1.9rem;
+    margin-bottom: 15px;
+    margin-top: 2rem;
+    text-align: center;
+
+}
+
+/* customer section */
+.customers {
+    padding: 3rem;
+    border: 1px solid red;
+    background-color: white;
+}
+
+.customer-container {
+    border-radius: 3rem;
+    margin: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    padding: 5rem;
+    gap: 6rem;
+
+
+}
+
+.card-image {
+    width: 100%;
+    height: 29rem;
+    justify-content: space-around;
+
+}
+
+/* sales section */
+.sales {
+    padding: 5rem;
+    border: 1px solid red;
+    background-color: white;
+}
+
+.sales-image {
+    width: 35rem;
+    padding: 3rem;
+    border-radius: 22%;
+    background-color: #B8D8F6;
+
+}
+
+.sales-number {
+    list-style-type: disc;
+    width: 56%;
+}
+
+.sales-text {
+    color: #007bff;
+    font-size: 3rem;
+    font-style: normal;
+    margin: 57rem;
+    padding: 8rem;
+    width: 35%;
+    text-align: center;
+}
+
+.sales-heading {
+    text-align: center;
+    font-size: 3rem;
+    margin-left: 40rem;
+    width: 49%;
+
+}
+
+.sales-section {
+    width: 73%;
+    display: flex;
+    margin: 17rem;
+    gap: 20rem;
+
+}
+
+/* direct-debit-section */
+.direct-debit {
+    padding: 5rem;
+    border: 1px solid red;
+    background-color: #F5F5F5;
+
+}
+
+.direct-debit-text {
+    font-size: 4rem;
+    margin-left: 49rem;
+    padding: 3.2rem;
+}
+
+.direct-debit-text span {
+    color: #007bff;
+}
+
+.direct-debit-par {
+    align-items: center;
+    width: 88%;
+    font-size: 2rem;
+    font-family: "Urbanist", sans-serif;
+    margin-left: 9rem;
+    text-align: center;
+    color: #737373;
+}
+
+.direct-debit-why {
+    margin-left: 39rem;
+    padding-top: 6rem;
+    padding-bottom: 3rem;
+    color: #737373;
+}
+
+.direct-debit-cards {
+    display: flex;
+    gap: 6rem;
+    margin: 12rem;
+}
+
+.direct-debit-card {
+    background-color: #ffffff;
+    width: 26rem;
+    height: 19rem;
+    justify-content: space-around;
+    padding: 2.3rem;
+    border-radius: 13.5%;
+}
+
+.direct-debit-image {
+    margin-bottom: 0.2rem;
+    margin-left: 7rem;
+    padding: .2rem;
+
+}
+
+.direct-debit-card-caption {
+    font-size: 2rem;
+    margin: 3rem;
+    width: 17rem;
+    text-align: center;
+}
+
+
+/* team-section */
+/* team{
+     padding: 5rem;
+     border: 1px solid red;
+    background-color: #F5F5F5;
+
+}
+
+.team-text{
+     padding: 5rem;
+    margin-left: 53rem;
+    font-size: 3.3rem;
+
+}
+
+.team-text span{
+    color: #1B82E2;
+} */
+
+/* kyc-section  */
+
+.kyc-section {
+    padding: 5rem;
+    border: 1px solid red;
+    background-color: #F5F5F5;
+    display: flex;
+}
+
+.card-kyc {
+    background-color: #B8D8F6;
+    padding: 10rem;
+    margin: 2rem;
+    border-radius: 7rem;
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    height: 3%;
+
+}
+
+.kyc-main {
+    width: 37%;
+    margin-right: 4rem;
+}
+
+.kyc-text1 {
+    font-size: 3.4rem;
+}
+
+.kyc-text2 {
+    color: #737373;
+    font-size: 3.4rem;
+}
+
+.kyc-button {
+    padding: 1rem;
+    border-radius: .5rem;
+    background-color: #007bff;
+}
+
+.kyc-image {
+    display: flex;
+    flex-direction: column;
+    width: 12rem;
+    padding: 0%;
+    margin-left: 20%;
+    gap: 0%;
+    height: 18rem;
+
+}
+
+/* contact section */
+
+.contact-section {
+    padding: 5rem;
+    border: 1px solid red;
+    background-color: #F5F5F5;
+    display: flex;
+}
+
+.contact-main{
+display: flex;
+flex-direction: column;
+}
+
+.contact-main-heading {
+    margin: 3.2rem;
+    font-size: 3.4rem;
+}
+
+.contact-main-par {
+    padding: 2rem;
+    margin: 3.2rem;
+    font-size: 2.4rem;
+    color: #737373;
+    width: 63rem;
+}
+
+
+.contact-card{
+border-radius: .9rem solid;
+width: 30rem;
+height: 3rem;
+display: flex;
+background-color: #737373;;
+
+}
+
+.contact-button{
+    padding: 1rem;
+    border-radius: .9rem;
+    background-color: #007bff;
+    margin-left: 32rem;
+    width: 17rem;
+}
+
+.contact-area{
+    margin-left: 82rem;
+   
+}
+
+.contact-finale{
+    display: flex;
+    flex-direction: column;
+    margin-top: 5rem;
+    margin-left:3rem;
+}
